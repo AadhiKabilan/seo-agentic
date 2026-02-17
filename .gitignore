@@ -1,0 +1,97 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ======================
+# IDE / Editor
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Playwright / Browser
+# ======================
+.playwright/
+ms-playwright/
+node_modules/
+
+# ======================
+# Model caches / HF
+# ======================
+.cache/
+.huggingface/
+hf_cache/
+transformers_cache/
+sentence_transformers_cache/
+
+# ======================
+# Ollama / LLM runtime
+# ======================
+.ollama/
+ollama_data/
+*.gguf
+
+# ======================
+# Large Data / Crawled Pages (don’t commit)
+# ======================
+data/raw_pages/
+data/degraded_pages/
+data/fixed_pages/
+data/replica/
+data/assets/
+
+# Allow small JSONL results if you want (optional)
+# !data/detections.jsonl
+# !data/plans.jsonl
+# !data/fixes.jsonl
+
+# ======================
+# Secrets / Config
+# ======================
+.env
+.env.*
+config/secrets.json
+secrets.json
+api_keys.json
+
+# ======================
+# Logs / Outputs
+# ======================
+logs/
+outputs/
+tmp/
+temp/
+
+# ======================
+# Jupyter (if any)
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Docker (optional)
+# ======================
+docker-data/

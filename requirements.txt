@@ -1,0 +1,11 @@
+playwright==1.35.0
+beautifulsoup4==4.12.2
+requests==2.31.0
+lxml==4.9.3
+tqdm==4.65.0
+validators==0.20.0
+sentence-transformers==2.2.2
+numpy==1.25.2
+python-magic==0.4.27
+ollama
+huggingface-hub==0.14.1
